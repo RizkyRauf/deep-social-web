@@ -44,6 +44,11 @@ Google Cloud OAuth Branding: add the domain root to **Authorized domains** too, 
 
 At your DNS provider, point only the new subdomain/domain to Vercel (CNAME/A per Vercel instructions). Keep `deepsocial.tech` and `media`/Dashboard records unchanged.
 
+## Logo / app image
+
+- `logo.png` (120×120, PNG, solid `#0f766e` background) is the exact logo shown in the site header and used as favicon.
+- Upload the **same file** `logo.png` when Google Cloud asks for the OAuth app logo (120×120, max 1 MB) or when Meta asks for an app icon, so the registered image matches the website.
+
 ## Notes
 
 - Legal text is a practical draft for this application and mentions Google/YouTube API Services Limited Use, Meta data deletion, TikTok, and Threads.
